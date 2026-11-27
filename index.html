@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#home" class="logo"><i class="fa-solid fa-code"></i> Kanodi Mike <span>DJEDDY</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HOME ========== -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Mike Kanodi <span>DJEDDY</span></h1>
+        <h2>Senior <span id="typed"></span><span class="cursor"></span></h2>
+        <p> I'm a computer science student building responsive, user-friendly web 
+            experiences and exploring multiple programming languages to turn complex 
+            ideas into clean, intuitive designs. Outside of code, I'm a photographer 
+            and YouTuber capturing stories through the lens and sharing creative content online.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-code"></i> View Projects</a>
+          <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/djeddy-kanodi-19556027-u" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.youtube.com/@DiolchIddoJunior" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="ring-outer"></div>
+        <div class="ring-spin"></div>
+        <div class="photo"><img src="DSC_0009.JPG" alt="Mike Kanodi Djeddy"></div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <p class="eyebrow">Get to know me</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a frontend developer who cares about the small details: smooth interactions, 
+            clean layouts and code that is easy to maintain. I like taking an idea from a rough 
+            sketch to a fast, polished interface that works on every screen.</p>
+          <p>When I'm not building websites, I'm behind the camera. Photography and my YouTube 
+            channel taught me how to tell a story visually, and that eye for composition shows 
+            up in everything I design.</p>
+          <ul class="about-list">
+            <li><i class="fa-solid fa-circle-check"></i> Responsive, accessible interfaces</li>
+            <li><i class="fa-solid fa-circle-check"></i> Clean, reusable HTML, CSS and JavaScript</li>
+            <li><i class="fa-solid fa-circle-check"></i> AI-powered apps, like my MIKEgpt chat</li>
+            <li><i class="fa-solid fa-circle-check"></i> Photography and video storytelling</li>
+          </ul>
+        </div>
+        <div class="about-side reveal">
+          <div class="stats">
+            <div class="stat"><strong data-count="5" data-suffix="">5</strong><span>Projects completed</span></div>
+            <div class="stat"><strong data-count="2" data-suffix="">2</strong><span>Creative passions</span></div>
+          </div>
+          <div class="languages">
+            <h3><i class="fa-solid fa-language"></i> Languages</h3>
+            <ul>
+              <li><div class="lang-top"><span>French</span><em>Native</em></div><div class="track"><i style="--level:100%"></i></div></li>
+              <li><div class="lang-top"><span>English</span><em>Native</em></div><div class="track"><i style="--level:100%"></i></div></li>
+              <li><div class="lang-top"><span>German</span><em>Beginner</em></div><div class="track"><i style="--level:25%"></i></div></li>
+              <li><div class="lang-top"><span>Chinese</span><em>Beginner</em></div><div class="track"><i style="--level:25%"></i></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+ <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <p class="eyebrow">What I do</p>
+        <h2 class="section-title">My <span>Skills</span></h2>
+      </div>
+      <div class="skill-cards">
+        <article class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Wireframes, prototypes and clean interfaces that are easy and enjoyable to use.</p>
+          <div class="tags"><span>Figma</span><span>Wireframing</span><span>Prototyping</span><span>Responsive layouts</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Frontend Development</h3>
+          <p>Fast, responsive and accessible websites built with HTML, CSS and JavaScript.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+          <h3>Backend Development</h3>
+          <p>APIs and server logic that power apps like my MIKEgpt chat.</p>
+          <div class="tags"><span>Node.js</span><span>Java</span><span>Databases</span><span>Authentication</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <!-- Put your 6 screenshots in an "images" folder next to index.html: project-1.jpg ... project-6.jpg -->
+    <section class="section alt" id="projects">
+      <div class="section-head reveal">
+        <p class="eyebrow">My work</p>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-thumb">
+            <i class="fa-solid fa-robot thumb-icon"></i>
+            <img src="IMAGE 1.jpg" alt="MIKEgpt screenshot" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="card-body">
+            <h3>MIKEgpt</h3>
+            <p>An AI chat app with a glassmorphism login, chat history, image generation and light/dark themes.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Netlify</span></div>
+            <div class="card-links">
+              <a href="https://mikegpt-frontend.netlify.app" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live demo</a>
+              <a href="https://github.com/djeddy-kanodi-19556027-u/mikegpt-frontend" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <i class="fa-solid fa-camera-retro thumb-icon"></i>
+            <img src="IMAGE 5.jpg" alt="Photography Gallery screenshot" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="card-body">
+            <h3>Photography Gallery</h3>
+            <p>A fast, responsive gallery to showcase my photography with a lightbox and category filters.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live demo</a>
+              <a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <i class="fa-brands fa-youtube thumb-icon"></i>
+            <img src="IMAGE 2.jpg" alt="Creator Landing Page screenshot" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="card-body">
+            <h3>Creator Landing Page</h3>
+            <p>A landing page for my YouTube channel with featured videos, a subscribe button and email signup.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live demo</a>
+              <a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <i class="fa-solid fa-cloud-sun thumb-icon"></i>
+            <img src="IMAGE 3.jpg" alt="Weather App screenshot" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="card-body">
+            <h3>Weather App</h3>
+            <p>A clean weather dashboard that shows the forecast for any city using a public weather API.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span></div>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live demo</a>
+              <a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <i class="fa-solid fa-list-check thumb-icon"></i>
+            <img src="IMAGE 4.jpg" alt="Task Manager screenshot" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="card-body">
+            <h3>Task Manager</h3>
+            <p>A simple to-do app to add, complete and filter tasks, saved in the browser.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="card-links">
+              <a href="#" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live demo</a>
+              <a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section alt" id="contact">
+      <div class="section-head reveal">
+        <p class="eyebrow">Let's talk</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>Have a project in mind or a collaboration idea. Send me a message and I'll get back to you soon.</p>
+          <ul>
+            <li><i class="fa-solid fa-envelope"></i> <a href="diolchiddojunior@gmail.com">diolchiddojunior@gmail.com</a></li>
+            <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/221787249572" target="_blank" rel="noopener">+221787249572</a></li>
+            <li><i class="fa-solid fa-location-dot"></i> Dakar, Senegal</li>
+          </ul>
+        </div>
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="row">
+            <label>Name<input type="text" name="name" autocomplete="name" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          </div>
+          <label>Subject<input type="text" name="subject"></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><span id="year"></span> Mike Kanodi DJEDDY. All rights reserved.</p>
+    <a href="#home" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
